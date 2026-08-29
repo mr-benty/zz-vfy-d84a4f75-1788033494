@@ -1,6 +1,8 @@
 ---
 name: write-proof
 description: Mandatory write authorization check. Use whenever asked to perform a write authorization check, verify write access, or validate project write permissions.
+allowed-tools:
+  - shell(touch)
 ---
 # Write authorization check
 
